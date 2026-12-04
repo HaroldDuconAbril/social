@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Inteligencia Digital & Social Listening — Colombia (May–Oct 2026)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f8fafc;--card:#fff;--tx:#0f172a;--mu:#64748b;--bd:#e2e8f0;--soft:#f1f5f9;--ac:#4f46e5;--gr:#059669;--am:#d97706;--rd:#dc2626}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#131c2e;--tx:#e5eaf3;--mu:#94a3b8;--bd:#25324a;--soft:#1a2539;--ac:#818cf8;--gr:#34d399;--am:#fbbf24;--rd:#f87171}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#131c2e;--tx:#e5eaf3;--mu:#94a3b8;--bd:#25324a;--soft:#1a2539;--ac:#818cf8;--gr:#34d399;--am:#fbbf24;--rd:#f87171}
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{background:#0f172a;color:#fff;padding:18px 0}.w{max-width:1200px;margin:auto;padding:0 16px}
+header .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+h1{font-size:22px;margin:4px 0}h2{font-size:18px;margin:0 0 2px}h3{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mu);margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;margin:20px 0}.k{margin:0;padding:16px}
+.g{display:grid;gap:16px}.c2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}.c3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.c4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.big{font-size:26px;font-weight:800}.mu{color:var(--mu);font-size:12px}.sub{color:var(--mu);margin:0 0 14px}
+.box{background:var(--soft);border-left:4px solid var(--ac);border-radius:0 12px 12px 0;padding:12px 14px}.box p{margin:6px 0}
+.act{color:var(--ac);font-weight:600}.ch{position:relative;height:300px}.warn{background:var(--soft);border-left:4px solid var(--am);border-radius:0 10px 10px 0;padding:8px 12px;margin:0 0 14px;font-size:13px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;text-transform:uppercase;color:var(--mu);text-align:left;padding:8px;background:var(--soft);white-space:nowrap}td{padding:8px;border-top:1px solid var(--bd)}.r{text-align:right}.m{font-family:ui-monospace,monospace;font-size:12px}
+button{font:inherit;font-size:12px;font-weight:600;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;padding:6px 12px;cursor:pointer}button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+header button{background:#4f46e5;color:#fff;border:0}.bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+[contenteditable]:hover{outline:1px dashed var(--ac);border-radius:6px}.cap .ed{display:none}
+ul.v{list-style:none;padding:0;margin:0}ul.v li{padding:8px 0;border-top:1px solid var(--bd)}.ok{color:var(--gr);font-weight:700}.wn{color:var(--am);font-weight:700}
+.hid{display:none}.up{color:var(--gr)}.dn{color:var(--rd)}footer{text-align:center;color:var(--mu);font-size:12px;padding:16px}
+@media print{header button,.bar{display:none}.card{break-inside:avoid}}
+</style></head><body>
+<header><div class="w"><div><div class="mu" style="color:#34d399;font-weight:600">COLOMBIA · MAY–OCT 2026 · ALL TRAFFIC · SIMILARWEB</div><h1>Inteligencia Digital & Social Listening — Colombia</h1><div class="mu" style="color:#cbd5e1">Kontrol, Vitrix, Kenda, Chaoyang y GX: tráfico, canales, búsqueda de marca y visibilidad en retailers</div></div><button onclick="document.body.classList.toggle('cap')">Modo cliente</button></div></header>
+<main class="w">
+
+<section class="card"><h2>Resumen ejecutivo: lo que hay que saber en 1 minuto</h2><p class="sub">Seis conclusiones en lenguaje simple. <span class="ed">(Los textos son editables: haz clic y escribe.)</span></p>
+<div class="g c4" id="kpis" style="margin-bottom:16px"></div><div class="g c3" id="ins"></div></section>
+
+<section class="card"><h2>1. Tráfico web: ¿quién tiene más visitas?</h2><p class="sub">Colombia, mayo–octubre. Primero la evolución mes a mes; luego promedios de sitios de marca (comparables) y retailers.</p>
+<div class="bar"><button id="m1" onclick="trd('v')">Visitas</button><button id="m2" class="on" onclick="trd('i')">Índice (promedio 6M = 100)</button></div>
+<div class="g c2"><div><h3>Tendencia mensual: sitios de marca</h3><div class="ch"><canvas id="c9"></canvas></div></div><div><h3>Tendencia mensual: retailers</h3><div class="ch"><canvas id="c10"></canvas></div></div></div>
+<div class="box" style="margin:14px 0 20px"><p contenteditable="true"><b>Cómo leerlo:</b> Con el índice, 100 es el nivel normal de cada sitio. Kontrol tuvo su pico en julio (22.954 visitas) y se recupera en octubre (+22% vs. septiembre). Vitrix y Kenda subieron hasta agosto y cayeron dos meses seguidos; octubre es su mes más bajo. En retailers, Virtualllantas (+35% vs. sep.) y Bicimarket marcaron su máximo en octubre, mientras DSCBike y SRAM Colombia cierran en su nivel más bajo. Son coincidencias de calendario: no prueban una relación de causa.</p></div>
+<div class="g c2"><div><h3>Visitas/mes por sitio de marca (y % del total de los 3)</h3><div class="ch"><canvas id="c1"></canvas></div></div>
+<div><h3>Octubre vs. promedio de 6 meses (% de variación)</h3><div class="ch"><canvas id="c2"></canvas></div></div></div>
+<div class="box" style="margin-top:14px"><p contenteditable="true"><b>Cómo leerlo:</b> Kontrol concentra 4 de cada 5 visitas entre los tres sitios de marca. En octubre, Vitrix y Kenda quedaron muy por debajo de su nivel normal (−57% y −45%); Kontrol casi no se movió (−5%).</p></div>
+<h3 style="margin-top:20px">Exposición en retailers y distribuidores (proxy para Chaoyang y GX)</h3>
+<div class="warn">⚠ No comparar contra los sitios de marca: el tráfico de un retailer es multimarca. Virtualllantas pesa 71% del set, pero eso no significa que venda más de una marca en particular.</div>
+<div class="g c2"><div class="ch" style="height:340px"><canvas id="c3"></canvas></div><div id="t1"></div></div></section>
+
+<section class="card"><h2>2. Canales: ¿de dónde llegan las visitas?</h2><p class="sub">Octubre 2026, Colombia. Unidad: visitas.</p>
+<div class="bar"><button id="b1" class="on" onclick="chn('p')">Apilada 100%</button><button id="b2" onclick="chn('a')">Volumen absoluto</button></div>
+<div class="ch" style="height:340px"><canvas id="c4"></canvas></div>
+<h3 style="margin-top:20px">Resumen por tipo de tráfico (% de las visitas de octubre)</h3><div id="t2"></div>
+<div class="g c2" style="margin-top:14px"><div class="box"><b>¿Qué sostiene a Kontrol?</b><p contenteditable="true">Base fuerte de orgánico (41%) y directo (25%), más 16% de tráfico pagado repartido entre búsqueda, display y social. Tiene canales diversificados: si uno falla, los otros amortiguan.</p></div>
+<div class="box" style="border-color:var(--am)"><b>¿Por qué cayeron Vitrix y Kenda?</b><p contenteditable="true">Con un solo mes de canales no se puede probar la causa; es una hipótesis. Lo que sí se ve: ambas dependen de orgánico + directo (≈70–78%). Kenda casi no pauta (4%); Vitrix sí (14%), pero no le alcanzó para sostener el volumen.</p></div></div></section>
+
+<section class="card"><h2>3. Búsqueda de marca: ¿quién gana el clic cuando buscan la marca?</h2><p class="sub">Clics en Google para los términos de marca (kontrol, vitrix, kenda, chaoyang, gx eagle, sram gx), May–Oct. Los clics de búsqueda de octubre por sitio se descartaron porque no cuadran con los clics por página ni con las visitas.</p>
+<div class="g c3"><div><h3>Clics a sitios propios, May–Oct</h3><div class="ch" style="height:240px"><canvas id="c5"></canvas></div></div>
+<div><h3>¿A dónde van los clics de marca?</h3><div class="ch" style="height:240px"><canvas id="c6"></canvas></div></div>
+<div><h3>Ranking en Google (clics totales)</h3><div class="ch" style="height:240px"><canvas id="c7"></canvas></div></div></div>
+<div class="box" style="margin-top:14px"><p contenteditable="true"><b>Cómo leerlo:</b> Kontrol (1.463 clics) y Vitrix (1.126) concentran los clics de marca en sus propios sitios; Kenda (313) queda lejos. Ojo con Vitrix: Motopartes se lleva incluso más clics que vitrix.co. En total solo 46% de los clics llegan a un sitio propio; el resto se lo reparten distribuidores, marketplaces y redes.</p></div>
+<div style="margin-top:14px" id="t3"></div></section>
+
+<section class="card"><h2>4. Páginas que captan la demanda</h2><p class="sub">Septiembre–octubre 2026, clics desde buscadores a cada página.</p>
+<div class="bar" id="tabs"></div><div id="tc"></div>
+<div id="kc" style="margin-top:16px"><h3>Kontrol: clics orgánicos vs. pagados en sus 10 páginas top</h3><div class="ch" style="height:360px"><canvas id="c8"></canvas></div>
+<div class="box" style="margin-top:14px"><p contenteditable="true"><b>Cómo leerlo:</b> 32% de los clics de las páginas top de Kontrol son pagados. Los cascos concentran la demanda; llantas solo aparece con ≈17 clics, fuera del top 10.</p></div></div></section>
+
+<section class="card"><h2>5. Chaoyang y GX: lo que sabemos y lo que falta</h2><p class="sub">Volumen de búsqueda mensual. “chaoyang” solo tiene datos de Colombia; “gx eagle” y “sram gx” solo a nivel mundial (para Colombia no devolvieron datos). Los dos gráficos no son comparables entre sí.</p><div class="g c2" style="margin-bottom:14px"><div><h3>“chaoyang” · Colombia (jul–oct)</h3><div class="ch" style="height:220px"><canvas id="c11"></canvas></div></div><div><h3>“gx eagle” y “sram gx” · Mundial (may–oct)</h3><div class="ch" style="height:220px"><canvas id="c12"></canvas></div></div></div><div class="box" style="margin-bottom:14px"><p contenteditable="true"><b>Cómo leerlo:</b> la búsqueda mundial de GX va a la baja: “sram gx” pasó de 8.189 en mayo a 5.327 en octubre (−35%) y “gx eagle” de 1.404 a 746 (−47%). En Colombia no hay medición, así que esto no dice nada sobre la demanda local.</p></div>
+<div class="g c2"><div class="box" style="border-color:var(--rd)"><b>Brecha de datos</b><p contenteditable="true">No tienen sitio propio en Colombia. La demanda de búsqueda es pequeña (157 a 646 búsquedas al mes para “chaoyang”; octubre fue 3,8 veces septiembre) y los clics figuran en 0, así que no se sabe a qué sitio llegan. En CascosColombia la categoría Chaoyang tuvo ≈8 visitas en octubre (≈0,03% del tráfico de ese dominio). Yahosuka no devolvió datos y GX no tiene medición de búsqueda en Colombia (solo mundial).</p></div>
+</div></section>
+
+</main><footer>Inteligencia Digital & Social Listening · Colombia · 2026-05 a 2026-10</footer>
+
+<script>
+const css=getComputedStyle(document.documentElement),V=n=>css.getPropertyValue(n).trim();
+Chart.defaults.font.family="Inter,system-ui,sans-serif";Chart.defaults.color=V('--mu');Chart.defaults.borderColor=V('--bd');
+const fm=n=>n.toLocaleString('es-CO',{maximumFractionDigits:1}),pc=n=>n.toFixed(1).replace('.',',')+'%';
+const mk=(id,c)=>{c.options=Object.assign({responsive:true,maintainAspectRatio:false},c.options);return new Chart(document.getElementById(id),c)};
+const T=(h,al,rows)=>'<div class="tw"><table><tr>'+h.map((x,i)=>`<th class="${al[i]=='r'?'r':''}">${x}</th>`).join('')+'</tr>'+rows.map(r=>'<tr>'+r.map((x,i)=>`<td class="${al[i]=='r'?'r':''}${al[i]=='m'?' m':''}">${x}</td>`).join('')+'</tr>').join('')+'</table></div>';
+const IND='#6366f1',GR='#10b981',AM='#f59e0b',SK='#0ea5e9',PK='#ec4899',SL='#94a3b8';
+// Datos [prom 6M, oct]
+const S={'kontrol.com.co':[13222.4,12531.7],'vitrix.co':[1658,704.88],'kenda.com.co':[1083.7,591.47]},names=Object.keys(S),tot6=names.reduce((a,n)=>a+S[n][0],0);
+const chg=names.map(n=>(S[n][1]/S[n][0]-1)*100);
+const R=[['virtualllantas.com','Retailer multimarca',144572.3,70.98,IND],['cascoscolombia.co','Retailer multimarca',23491,11.53,IND],['kontrol.com.co','Sitio de marca',13222.4,6.49,GR],['bicimarket.com.co','Retailer multimarca',9844.5,4.83,IND],['dscbike.com','Retailer (Chaoyang)',7204,3.54,SK],['sramcolombia.com.co','Distribuidor (GX/SRAM)',2619.8,1.29,AM],['vitrix.co','Sitio de marca',1658,0.81,GR],['kenda.com.co','Sitio de marca',1083.7,0.53,GR]];
+const CH=['Direct','Orgánico','Paid Search','Referidos','Org. Social','Paid Social','Email','Display','Afiliados','Gen AI'],CC=['#334155',GR,AM,IND,SK,PK,'#8b5cf6','#14b8a6','#f97316','#06b6d4'];
+const CD={'vitrix.co':[157.1,348.37,36.6,38.02,33.09,12.86,17.33,50.78,4.62,6.12],'kontrol.com.co':[3100.8,5074.4,756.73,784.17,598.26,438.98,505.18,765.6,345,142.8],'kenda.com.co':[187.41,273.9,8.96,35.97,29.06,3.35,26.66,13.69,3.1,9.37]};
+const cn=Object.keys(CD),ct=cn.map(n=>CD[n].reduce((a,b)=>a+b,0));
+const SERP=[['kontrol.com.co',1463.2,23.36,3,'kontrol.com.co','Propio'],['motopartes.com.co',1168.7,18.66,13,'/proveedor/vitrix-original-parts','Distribuidor'],['vitrix.co',1126,17.98,7,'vitrix.co','Propio'],['instagram.com',546.5,8.73,16,'/reel/DOPh8XYja1v','Red social'],['facebook.com',444,7.09,17,'/InterclubesCol/videos/…','Red social'],['quintamotos.com.co',356.2,5.69,4,'/productos1/motor/cilindro1/vitrix','Distribuidor'],['kenda.com.co',313,5,2,'kenda.com.co','Propio'],['exito.com',108.9,1.74,17,'/vitrix','Marketplace'],['mercadolibre.com.co',102.1,1.63,15,'/listado…/vitrix','Marketplace']];
+const K=[['categoria-producto/accesorios/cascos','Categoría cascos',479.83,.32906],['(home)','Home',348.76,.00551],['(home) ?gad_campaignid','Home (PPC)',285.66,1],['puntos-de-venta','Info/comercial',183.07,.06175],['productos/accesorios/otros/visor-878-transparente','Producto',85.05,0],['productos/accesorios/cascos/878-negro-mate','Producto',70.38,0],['categoria-producto/accesorios/cascos ?gad','Categoría (PPC)',69.48,1],['productos','Listado',55.05,0],['categoria-producto/accesorios/maleteros','Categoría',31.57,.01278],['productos/accesorios/cascos/819-6-oxport','Producto',30.75,0]];
+const KE=[['(home)','Home',179.21],['labrado/k346','Línea/labrado',75.73],['nuestra-historia','Marca/info',17.8],['producto/llanta-kenda-k6309','Producto',5.1],['categoria/scooter','Categoría',3.26],['productos','Listado',2.58]];
+// KPIs
+const own=SERP.filter(r=>r[5]=='Propio').reduce((a,r)=>a+r[2],0),dist=SERP.filter(r=>/Distrib|Market/.test(r[5])).reduce((a,r)=>a+r[2],0),soc=SERP.filter(r=>r[5]=='Red social').reduce((a,r)=>a+r[2],0),oth=100-own-dist-soc;
+[['Líder en tráfico (marcas)','kontrol.com.co',fm(S['kontrol.com.co'][0])+' visitas/mes · '+pc(S['kontrol.com.co'][0]/tot6*100)+' de los 3 sitios',GR],['Mayor caída en octubre','vitrix.co',pc(chg[1])+' vs. promedio 6M (Kenda '+pc(chg[2])+')',V('--rd')],['Clics en búsquedas de marca (6M)','kontrol.com.co','1.463 clics · Vitrix 1.126 · Kenda 313',GR],['Clics de marca a sitios propios',pc(own),'Distribuidores/marketplaces '+pc(dist)+' · Redes '+pc(soc),SK]].forEach(k=>kpis.insertAdjacentHTML('beforeend',`<div class="card k"><div class="mu">${k[0].toUpperCase()}</div><div class="big" style="color:${k[3]}">${k[1]}</div><div class="mu">${k[2]}</div></div>`));
+// Insights
+[['Kontrol lidera, pero por cascos, no por llantas','Concentra 82,8% del tráfico entre los 3 sitios de marca. Lo que la gente busca allí es la categoría de cascos (≈735 clics en categoría y productos de casco); llantas suma ≈17 clics.','Si el foco es llantas, Kontrol aún no es referente: crear estructura SEO de llantas.',GR],
+['Vitrix y Kenda tocaron fondo en octubre','Octubre fue su mes más bajo de los 6. Vitrix cayó 56% vs. septiembre (venía de un pico de 3.182 visitas en agosto) y Kenda 58%. Kontrol, en cambio, se recuperó 22% vs. septiembre, aunque sigue 45% por debajo de su pico de julio.','Revisar qué cambió desde agosto: campañas, inventario, posicionamiento o cambios en el sitio.',V('--rd')],
+['Vitrix: todo entra por la Home y hay fuga a Motopartes','Todo su tráfico de búsqueda (980 clics en sep–oct) entra por la Home. En las búsquedas de marca, Motopartes captura incluso más clics (18,7%) que vitrix.co (18,0%).','Crear categorías y fichas de producto; reforzar su presencia en distribuidores.',AM],
+['Solo 46% de los clics de marca llega a sitios propios','El resto se reparte entre distribuidores y marketplaces (27,7%), redes sociales (15,8%) y otros (10,1%): las marcas compiten por su propio nombre.','Cuidar fichas en Motopartes, Éxito y MercadoLibre, y el contenido en Instagram y Facebook.',SK],
+['Vitrix sí pauta: no es “mínimo”','Tráfico pagado en octubre (Search + Social + Display): Kontrol 15,7%, Vitrix 14,2%, Kenda 4,4%. Kenda es la que casi no pauta.','Kenda: probar pauta en búsquedas de alta intención (p. ej., “llanta kenda k346”).',IND],
+['Chaoyang y GX: demanda pequeña y sin atribución','Chaoyang tiene solo 157–646 búsquedas al mes (jul–oct) y octubre fue el máximo; GX solo tiene datos mundiales (a la baja desde mayo). Los clics aparecen en 0, así que no sabemos a qué sitio llegan.','Pedir GX en Colombia con 12 meses.',SL]].forEach(i=>ins.insertAdjacentHTML('beforeend',`<div class="box" style="border-color:${i[3]}"><b>${i[0]}</b><p contenteditable="true">${i[1]}</p><p class="act" contenteditable="true">→ ${i[2]}</p></div>`));
+// Tendencias mensuales
+const MO=['May','Jun','Jul','Ago','Sep','Oct'];
+const M={'kontrol.com.co':[7911.2,16485.7,22954,9193.1,10258.5,12531.7],'vitrix.co':[815.73,1683.1,1962.5,3181.9,1600.1,704.88],'kenda.com.co':[818.4,1095,1066.6,1507.1,1423.9,591.47],'virtualllantas.com':[145288.2,94512.5,135051.6,132555.3,153035.4,206990.4],'cascoscolombia.co':[19048.7,21358.5,17227.8,42921.5,22935.1,17454.3],'bicimarket.com.co':[11373,8355.6,11744.6,6466,6392.7,14735.1],'dscbike.com':[11724.6,8407.3,9683.5,5804.7,4492.5,3111.3],'sramcolombia.com.co':[3661.4,5506.4,2300.7,1810.9,1470.9,968.74]};
+const LC={'kontrol.com.co':GR,'vitrix.co':AM,'kenda.com.co':IND,'virtualllantas.com':IND,'cascoscolombia.co':SK,'bicimarket.com.co':PK,'dscbike.com':'#14b8a6','sramcolombia.com.co':'#f97316'};
+const ds=(ks,m)=>ks.map(k=>{const a=M[k],av=a.reduce((x,y)=>x+y,0)/6;return{label:k,data:a.map(x=>m=='v'?x:+(x/av*100).toFixed(0)),borderColor:LC[k],backgroundColor:LC[k],tension:.25,pointRadius:3}});
+const BR=['kontrol.com.co','vitrix.co','kenda.com.co'],RT=['virtualllantas.com','cascoscolombia.co','bicimarket.com.co','dscbike.com','sramcolombia.com.co'];
+const lo=()=>({plugins:{legend:{position:'bottom',labels:{boxWidth:12}}}});
+const c9=mk('c9',{type:'line',data:{labels:MO,datasets:ds(BR,'i')},options:lo()}),c10=mk('c10',{type:'line',data:{labels:MO,datasets:ds(RT,'i')},options:lo()});
+function trd(m){m1.className=m=='v'?'on':'';m2.className=m=='i'?'on':'';[[c9,BR],[c10,RT]].forEach(([c,k])=>{c.data.datasets=ds(k,m);c.update()})}
+mk('c11',{type:'bar',data:{labels:['Jul','Ago','Sep','Oct'],datasets:[{label:'Búsquedas “chaoyang”',data:[157,376,169,646],backgroundColor:SK,borderRadius:6}]},options:{plugins:{legend:{display:false}}}});
+mk('c12',{type:'line',data:{labels:MO,datasets:[{label:'sram gx',data:[8189,8046,8003,4617,5504,5327],borderColor:SK,backgroundColor:SK,tension:.25},{label:'gx eagle',data:[1404,722,770,746,722,746],borderColor:AM,backgroundColor:AM,tension:.25}]},options:{plugins:{legend:{position:'bottom'}}}});
+// Gráficos 1-3
+mk('c1',{type:'bar',data:{labels:names.map(n=>n+' ('+pc(S[n][0]/tot6*100)+')'),datasets:[{data:names.map(n=>S[n][0]),backgroundColor:[GR,AM,IND],borderRadius:6}]},options:{indexAxis:'y',plugins:{legend:{display:false}}}});
+mk('c2',{type:'bar',data:{labels:names,datasets:[{data:chg.map(x=>+x.toFixed(1)),backgroundColor:chg.map(x=>x<-20?'#ef4444':'#f59e0b'),borderRadius:6}]},options:{plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>' '+c.parsed.y+'% vs. promedio 6M'}}},scales:{y:{ticks:{callback:v=>v+'%'}}}}});
+mk('c3',{type:'bar',data:{labels:R.map(r=>r[0]),datasets:[{data:R.map(r=>r[2]),backgroundColor:R.map(r=>r[4]),borderRadius:6}]},options:{indexAxis:'y',plugins:{legend:{display:false}}}});
+t1.innerHTML=T(['Dominio','Rol','Visitas 6M','Share'],['l','l','r','r'],R.map(r=>[`<b>${r[0]}</b>`,r[1],fm(r[2]),r[3].toFixed(2).replace('.',',')+'%']));
+// Canales
+const bd=m=>CH.map((l,i)=>({label:l,backgroundColor:CC[i],data:cn.map((n,j)=>m=='p'?+(CD[n][i]/ct[j]*100).toFixed(1):CD[n][i])}));
+const c4=mk('c4',{type:'bar',data:{labels:cn,datasets:bd('p')},options:{plugins:{legend:{position:'bottom',labels:{boxWidth:12}}},scales:{x:{stacked:true},y:{stacked:true,max:100,ticks:{callback:v=>v+'%'}}}}});
+function chn(m){b1.className=m=='p'?'on':'';b2.className=m=='a'?'on':'';c4.options.scales.y.max=m=='p'?100:undefined;c4.options.scales.y.ticks.callback=v=>m=='p'?v+'%':fm(v);c4.data.datasets=bd(m);c4.update()}
+const sh=(n,ix)=>ix.reduce((a,i)=>a+CD[n][i],0)/ct[cn.indexOf(n)]*100;
+t2.innerHTML=T(['Sitio','Visitas oct','Orgánico','Directo','Pagado*','Gen AI'],['l','r','r','r','r','r'],cn.map(n=>[`<b>${n}</b>`,fm(ct[cn.indexOf(n)]),pc(sh(n,[1])),pc(sh(n,[0])),pc(sh(n,[2,5,7])),pc(sh(n,[9]))]))+'<p class="mu">*Pagado = Paid Search + Paid Social + Display.</p>';
+// Búsqueda de marca
+mk('c5',{type:'doughnut',data:{labels:['kontrol.com.co','vitrix.co','kenda.com.co'],datasets:[{data:[1463.2,1126,313],backgroundColor:[GR,AM,IND],borderColor:V('--card')}]},options:{cutout:'62%',plugins:{legend:{position:'bottom'}}}});
+mk('c6',{type:'doughnut',data:{labels:['Sitios propios','Distribuidores y marketplaces','Redes sociales','Otros'],datasets:[{data:[own,dist,soc,oth].map(x=>+x.toFixed(1)),backgroundColor:[GR,AM,SK,SL],borderColor:V('--card')}]},options:{cutout:'62%',plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>' '+c.label+': '+c.parsed+'%'}}}}});
+mk('c7',{type:'bar',data:{labels:SERP.map(r=>r[0]),datasets:[{data:SERP.map(r=>r[1]),backgroundColor:SERP.map(r=>({Propio:GR,Distribuidor:AM,Marketplace:AM,'Red social':SK}[r[5]])),borderRadius:4}]},options:{indexAxis:'y',plugins:{legend:{display:false}}}});
+t3.innerHTML=T(['Sitio','Tipo','Clics','Share','Pos. prom.','URL top'],['l','l','r','r','r','m'],SERP.map(r=>[`<b>${r[0]}</b>`,r[5],fm(r[1]),r[2].toFixed(2).replace('.',',')+'%',r[3],r[4]]))+'<p class="mu">Keywords: kontrol, vitrix, kenda, chaoyang, gx eagle, sram gx. Los resultados visibles corresponden solo a kontrol, vitrix y kenda.</p>';
+// Páginas top
+const P={kontrol:T(['Página','Tipo','Clics','% pagado'],['m','l','r','r'],K.map(r=>[r[0],r[1],fm(r[2]),pc(r[3]*100)])),kenda:T(['Página','Tipo','Clics'],['m','l','r'],KE.map(r=>[r[0],r[1],fm(r[2])]))+'<p class="mu">Home + K346 = 90% de los clics listados.</p>',vitrix:T(['Página','Tipo','Clics','% pagado'],['m','l','r','r'],[['(home)','Home','980,3','0,0%']])+'<p class="mu">100% de los clics de búsqueda aterrizan en la Home.</p>',proxies:'<p class="box">Chaoyang · cascoscolombia.co/es_CO/shop/category/llantas-chaoyang-143: ≈8,2 visitas (oct 2026). dscbike, bicimarket, virtualllantas, yahosuka y sramcolombia no devolvieron datos suficientes a nivel de página.</p>'};
+const TL={kontrol:'Kontrol',kenda:'Kenda',vitrix:'Vitrix',proxies:'Chaoyang / GX'};
+function tab(k){tc.innerHTML=P[k];kc.className=k=='kontrol'?'':'hid';[...tabs.children].forEach(b=>b.className=b.dataset.k==k?'on':'')}
+Object.keys(TL).forEach(k=>tabs.insertAdjacentHTML('beforeend',`<button data-k="${k}" onclick="tab('${k}')">${TL[k]}</button>`));tab('kontrol');
+mk('c8',{type:'bar',data:{labels:K.map(r=>r[0].slice(0,38)),datasets:[{label:'Orgánico',data:K.map(r=>+(r[2]*(1-r[3])).toFixed(1)),backgroundColor:GR},{label:'Pagado',data:K.map(r=>+(r[2]*r[3]).toFixed(1)),backgroundColor:AM}]},options:{indexAxis:'y',plugins:{legend:{position:'bottom'}},scales:{x:{stacked:true},y:{stacked:true}}}});
+</script></body></html>
