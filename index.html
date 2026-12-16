@@ -18,13 +18,13 @@ h1{font-size:22px;margin:4px 0}h2{font-size:18px;margin:0 0 2px}h3{font-size:12p
 .tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;text-transform:uppercase;color:var(--mu);text-align:left;padding:8px;background:var(--soft);white-space:nowrap}td{padding:8px;border-top:1px solid var(--bd)}.r{text-align:right}.m{font-family:ui-monospace,monospace;font-size:12px}
 button{font:inherit;font-size:12px;font-weight:600;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;padding:6px 12px;cursor:pointer}button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 header button{background:#4f46e5;color:#fff;border:0}.bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
-header a.nav{background:#fff;color:#0f172a;text-decoration:none;font-weight:600;font-size:12px;border-radius:10px;padding:7px 12px}
+#vista2{width:100%;height:calc(100vh - 100px);border:0;display:block}#vista2[hidden]{display:none}
 [contenteditable]:hover{outline:1px dashed var(--ac);border-radius:6px}.cap .ed{display:none}
 ul.v{list-style:none;padding:0;margin:0}ul.v li{padding:8px 0;border-top:1px solid var(--bd)}.ok{color:var(--gr);font-weight:700}.wn{color:var(--am);font-weight:700}
 .hid{display:none}.up{color:var(--gr)}.dn{color:var(--rd)}footer{text-align:center;color:var(--mu);font-size:12px;padding:16px}
 @media print{header button,.bar{display:none}.card{break-inside:avoid}}
 </style></head><body>
-<header><div class="w"><div><div class="mu" style="color:#34d399;font-weight:600">COLOMBIA · MAY–OCT 2026 · ALL TRAFFIC · SIMILARWEB</div><h1>Inteligencia Digital & Social Listening — Colombia</h1><div class="mu" style="color:#cbd5e1">Kontrol, Vitrix, Kenda, Chaoyang y GX: tráfico, canales, búsqueda de marca y visibilidad en retailers</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="nav" href="Dashboard.html">Ver dashboard de Awareness →</a><button onclick="document.body.classList.toggle('cap')">Modo cliente</button></div></div></header>
+<header><div class="w"><div><div class="mu" style="color:#34d399;font-weight:600">COLOMBIA · MAY–OCT 2026 · ALL TRAFFIC · SIMILARWEB</div><h1>Inteligencia Digital & Social Listening — Colombia</h1><div class="mu" style="color:#cbd5e1">Kontrol, Vitrix, Kenda, Chaoyang y GX: tráfico, canales, búsqueda de marca y visibilidad en retailers</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button id="btnVista" onclick="vista()">Ver dashboard de Awareness →</button><button onclick="document.body.classList.toggle('cap')">Modo cliente</button></div></div></header>
 <main class="w">
 
 <section class="card"><h2>Resumen ejecutivo: lo que hay que saber en 1 minuto</h2><p class="sub">Seis conclusiones en lenguaje simple. <span class="ed">(Los textos son editables: haz clic y escribe.)</span></p>
@@ -64,7 +64,20 @@ ul.v{list-style:none;padding:0;margin:0}ul.v li{padding:8px 0;border-top:1px sol
 <div class="g c2"><div class="box" style="border-color:var(--rd)"><b>Brecha de datos</b><p contenteditable="true">No tienen sitio propio en Colombia. La demanda de búsqueda es pequeña (157 a 646 búsquedas al mes para “chaoyang”; octubre fue 3,8 veces septiembre) y los clics figuran en 0, así que no se sabe a qué sitio llegan. En CascosColombia la categoría Chaoyang tuvo ≈8 visitas en octubre (≈0,03% del tráfico de ese dominio). Yahosuka no devolvió datos y GX no tiene medición de búsqueda en Colombia (solo mundial).</p></div>
 </div></section>
 
-</main><footer>Inteligencia Digital & Social Listening · Colombia · 2026-05 a 2026-10</footer>
+</main>
+<iframe id="vista2" hidden title="Dashboard de Awareness"></iframe>
+<footer>Inteligencia Digital & Social Listening · Colombia · 2026-05 a 2026-10</footer>
+
+<script>
+function vista(){
+  var m=document.querySelector('main'),ft=document.querySelector('footer'),f=document.getElementById('vista2'),b=document.getElementById('btnVista');
+  var ver=f.hidden;
+  if(ver&&!f.getAttribute('src'))f.src='Dashboard.html';
+  f.hidden=!ver;m.hidden=ver;ft.hidden=ver;
+  b.textContent=ver?'← Volver al benchmark':'Ver dashboard de Awareness →';
+  window.scrollTo(0,0);
+}
+</script>
 
 <script>
 const css=getComputedStyle(document.documentElement),V=n=>css.getPropertyValue(n).trim();
