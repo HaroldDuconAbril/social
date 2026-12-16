@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Centro de Inteligencia de Marca | Omnicom Media</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#2f80ff;--mag:#c0138f;--tx:#f4f5fb;--mu:#a9aec6;--line:rgba(255,255,255,.14)}
+html,body{min-height:100%}
+body{font:15px/1.55 Inter,system-ui,sans-serif;color:var(--tx);background:#05060f url("fondo.jpeg") center/cover no-repeat fixed;display:flex;flex-direction:column;min-height:100vh}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+main{flex:1;display:flex;align-items:center;padding:72px 0 48px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.18em;color:#8fb8ff;margin-bottom:14px}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.08;font-weight:800;letter-spacing:-.03em;margin-bottom:16px;max-width:760px}
+h1 span{background:linear-gradient(90deg,#5b9bff,#e24bb8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mu);font-size:17px;max-width:640px;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.card{position:relative;overflow:hidden;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.06);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .2s,border-color .2s,background .2s}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--mag))}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:rgba(143,184,255,.55);background:rgba(255,255,255,.09);outline:none}
+.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(47,128,255,.28),rgba(192,19,143,.28));border:1px solid var(--line)}
+.ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tag{font-size:11px;font-weight:700;letter-spacing:.14em;color:#8fb8ff;text-transform:uppercase}
+.card h2{font-size:21px;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.card p{color:var(--mu);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips i{font-style:normal;font-size:11.5px;font-weight:500;color:#d6d9ea;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05)}
+.cta{margin-top:auto;padding-top:6px;display:flex;align-items:center;justify-content:space-between;font-weight:600;font-size:14px;color:#fff}
+.cta small{display:flex;align-items:center;gap:6px;font-weight:500;font-size:12px;color:var(--mu)}
+.cta small svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+footer{border-top:1px solid var(--line);background:rgba(3,4,12,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+footer img{height:22px;width:auto;display:block;opacity:.92}
+footer span{font-size:12px;color:var(--mu)}
+/* Modal */
+.ov{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,3,10,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ov.on{display:flex}
+.modal{width:100%;max-width:420px;padding:28px;border-radius:20px;background:#0f1124;border:1px solid var(--line);box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.modal h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.modal .sub{color:var(--mu);font-size:13.5px;margin-bottom:18px}
+.field{position:relative}
+.field input{width:100%;font:inherit;color:#fff;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:12px;padding:12px 70px 12px 14px}
+.field input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:transparent}
+.field button{position:absolute;right:6px;top:50%;transform:translateY(-50%);font:inherit;font-size:12px;font-weight:600;color:var(--mu);background:none;border:0;padding:6px 10px;cursor:pointer}
+.err{min-height:20px;margin-top:8px;font-size:13px;color:#ff7a90}
+.row{display:flex;gap:10px;margin-top:10px}
+.btn{flex:1;font:inherit;font-weight:600;font-size:14px;padding:11px 14px;border-radius:12px;cursor:pointer;border:1px solid var(--line);background:transparent;color:#fff}
+.btn.p{border:0;background:linear-gradient(90deg,var(--blue),#8a3ffc 60%,var(--mag))}
+.btn:disabled{opacity:.6;cursor:wait}
+.shake{animation:sh .35s}
+@keyframes sh{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+@media(max-width:600px){main{padding:48px 0 32px}.lead{font-size:15.5px;margin-bottom:32px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="wrap">
+    <div class="eyebrow">OMNICOM MEDIA · RESEARCH &amp; ANALYTICS</div>
+    <h1>Centro de <span>Inteligencia de Marca</span></h1>
+    <p class="lead">Tableros de investigación y analítica digital para la toma de decisiones. Selecciona un dashboard e ingresa tu clave de acceso.</p>
+    <div class="grid" id="cards"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo-omnicom-blanco.png" alt="Omnicom Media">
+    <span>© 2026 Omnicom Media · Research &amp; Analytics · Uso exclusivo del cliente</span>
+  </div>
+</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal" id="modal">
+    <h3 id="mTitle">Acceso al dashboard</h3>
+    <p class="sub" id="mSub"></p>
+    <div class="field">
+      <input type="password" id="pwd" placeholder="Clave de acceso" autocomplete="off" aria-label="Clave de acceso">
+      <button type="button" id="eye">Mostrar</button>
+    </div>
+    <div class="err" id="err" role="alert"></div>
+    <div class="row">
+      <button class="btn" id="cancel" type="button">Cancelar</button>
+      <button class="btn p" id="go" type="button">Ingresar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ================================================================
+   LISTA DE DASHBOARDS
+   Para agregar uno nuevo: copia un bloque { ... }, cambia los textos,
+   la url y la clave (hash). Cómo generar el hash: ver instrucciones.
+   ================================================================ */
+var DASHBOARDS=[
+  {
+    id:'llantas',
+    tag:'Benchmark digital',
+    titulo:'Benchmark digital · Llantas',
+    desc:'Tráfico web, canales, búsqueda de marca y visibilidad en retailers de Kontrol, Vitrix, Kenda, Chaoyang y GX.',
+    chips:['Colombia','May–Oct 2026','Similarweb'],
+    url:'llantas.html',
+    hash:'4cf44d95f35984366f1559b92d2d1721374e638b59e11ad04576d4a803f5b329',
+    icono:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 3v5.8M12 15.2V21M3 12h5.8M15.2 12H21"/>'
+  },
+  {
+    id:'cruzverde',
+    tag:'Brand tracking',
+    titulo:'Brand tracking · Droguerías',
+    desc:'Conocimiento de marca y publicitario de Cruz Verde y su competencia, con lectura por zona y nivel socioeconómico.',
+    chips:['Colombia','M1 a M5','Cruz Verde'],
+    url:'cruzverde.html',
+    hash:'b5af1588f21547b1c1561fc9540c45ac50e890e9d9b2f9969d2b0229851b34e3',
+    icono:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'
+  }
+];
+
+var LOCK='<svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>';
+var cards=document.getElementById('cards');
+DASHBOARDS.forEach(function(d){
+  var b=document.createElement('button');
+  b.className='card';b.type='button';b.setAttribute('data-id',d.id);
+  b.innerHTML='<div class="ico"><svg viewBox="0 0 24 24">'+d.icono+'</svg></div>'+
+    '<div class="tag">'+d.tag+'</div><h2>'+d.titulo+'</h2><p>'+d.desc+'</p>'+
+    '<div class="chips">'+d.chips.map(function(c){return'<i>'+c+'</i>'}).join('')+'</div>'+
+    '<div class="cta"><span>Acceder →</span><small>'+LOCK+'Acceso con clave</small></div>';
+  b.addEventListener('click',function(){abrir(d)});
+  cards.appendChild(b);
+});
+
+var ov=document.getElementById('ov'),pwd=document.getElementById('pwd'),err=document.getElementById('err'),go=document.getElementById('go'),actual=null,lastFocus=null;
+function abrir(d){actual=d;lastFocus=document.activeElement;document.getElementById('mSub').textContent=d.titulo;pwd.value='';pwd.type='password';document.getElementById('eye').textContent='Mostrar';err.textContent='';ov.classList.add('on');setTimeout(function(){pwd.focus()},30)}
+function cerrar(){ov.classList.remove('on');actual=null;if(lastFocus)lastFocus.focus()}
+function sha256(t){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2)}).join('')})}
+function validar(){
+  if(!actual)return;
+  var v=pwd.value;
+  if(!v){err.textContent='Escribe la clave de acceso.';return}
+  if(!(window.crypto&&crypto.subtle)){err.textContent='Abre esta página desde su dirección https para poder validar la clave.';return}
+  go.disabled=true;
+  sha256(v).then(function(h){
+    go.disabled=false;
+    if(h===actual.hash){
+      try{sessionStorage.setItem('acceso_'+actual.id,'ok')}catch(e){}
+      location.href=actual.url;
+    }else{
+      err.textContent='Clave incorrecta. Inténtalo de nuevo.';
+      var m=document.getElementById('modal');m.classList.remove('shake');void m.offsetWidth;m.classList.add('shake');
+      pwd.select();
+    }
+  });
+}
+go.addEventListener('click',validar);
+document.getElementById('cancel').addEventListener('click',cerrar);
+document.getElementById('eye').addEventListener('click',function(){var s=pwd.type==='password';pwd.type=s?'text':'password';this.textContent=s?'Ocultar':'Mostrar'});
+pwd.addEventListener('keydown',function(e){if(e.key==='Enter')validar()});
+ov.addEventListener('click',function(e){if(e.target===ov)cerrar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&actual)cerrar()});
+</script>
+</body>
+</html>
