@@ -23,8 +23,19 @@ header a.nav{background:#fff;color:#0f172a;text-decoration:none;font-weight:600;
 ul.v{list-style:none;padding:0;margin:0}ul.v li{padding:8px 0;border-top:1px solid var(--bd)}.ok{color:var(--gr);font-weight:700}.wn{color:var(--am);font-weight:700}
 .hid{display:none}.up{color:var(--gr)}.dn{color:var(--rd)}footer{text-align:center;color:var(--mu);font-size:12px;padding:16px}
 @media print{header button,.bar{display:none}.card{break-inside:avoid}}
+/* Fondo del portal (mismo que index.html) */
+html{background:#05060f}
+html::before{content:"";position:fixed;inset:0;z-index:-1;background:url("fondo.jpeg") center/cover no-repeat;pointer-events:none}
+body{background:transparent;min-height:100vh}
+header{background:rgba(15,23,42,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12)}
+main.w{display:flow-root;width:min(1200px,calc(100% - 24px));margin:20px auto;padding:0 20px 8px;background:rgba(248,250,252,.95);background:color-mix(in srgb,var(--bg) 95%,transparent);border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.45)}
+footer{color:#cbd5e1}
+header a.nav{display:inline-flex;align-items:center;gap:6px;transition:transform .15s,filter .15s}
+header a.nav:hover,header a.nav:focus-visible{transform:translateX(-2px);filter:brightness(.94)}
+@media(max-width:480px){main.w{width:calc(100% - 16px);margin:10px auto;padding:0 12px 4px;border-radius:16px}}
+@media print{html::before{display:none}html{background:#fff}header{background:#0f172a}main.w{width:auto;margin:0;padding:0;background:#fff;border:0;box-shadow:none;border-radius:0}footer{color:#64748b}}
 </style></head><body>
-<header><div class="w"><div><div class="mu" style="color:#34d399;font-weight:600">COLOMBIA · MAY–OCT 2026 · ALL TRAFFIC · SIMILARWEB</div><h1>Inteligencia Digital & Social Listening — Colombia</h1><div class="mu" style="color:#cbd5e1">Kontrol, Vitrix, Kenda, Chaoyang y GX: tráfico, canales, búsqueda de marca y visibilidad en retailers</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="nav" href="index.html">← Portal de dashboards</a><button onclick="document.body.classList.toggle('cap')">Modo cliente</button></div></div></header>
+<header><div class="w"><div><div class="mu" style="color:#34d399;font-weight:600">COLOMBIA · MAY–OCT 2026 · ALL TRAFFIC · SIMILARWEB</div><h1>Inteligencia Digital & Social Listening — Colombia</h1><div class="mu" style="color:#cbd5e1">Kontrol, Vitrix, Kenda, Chaoyang y GX: tráfico, canales, búsqueda de marca y visibilidad en retailers</div></div><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><a class="nav" href="index.html">← Volver al portal</a><button onclick="document.body.classList.toggle('cap')">Modo cliente</button></div></div></header>
 <main class="w">
 
 <section class="card"><h2>Resumen ejecutivo: lo que hay que saber en 1 minuto</h2><p class="sub">Seis conclusiones en lenguaje simple. <span class="ed">(Los textos son editables: haz clic y escribe.)</span></p>
